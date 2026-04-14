@@ -1,0 +1,61 @@
+{
+  "name": "@li-fi-agentkit/core",
+  "version": "0.1.0",
+  "description": "YieldKit SDK core package (agent + tools + wallet adapters).",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techwithmide/li-fi-agentkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/techwithmide/li-fi-agentkit/issues"
+  },
+  "homepage": "https://github.com/techwithmide/li-fi-agentkit#readme",
+  "type": "commonjs",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.46.0",
+    "@langchain/core": "^1.1.39",
+    "@lifi/sdk": "^3.16.3",
+    "axios": "^1.15.0",
+    "ethers": "^6.16.0",
+    "viem": "^2.47.12",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./langchain": {
+      "types": "./dist/langchain.d.ts",
+      "import": "./dist/langchain.mjs",
+      "require": "./dist/langchain.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  }
+}

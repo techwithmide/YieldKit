@@ -1,0 +1,21 @@
+{
+  "name": "li-fi-agentkit",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @li-fi-agentkit/core",
+    "dev": "npm run dev -w @li-fi-agentkit/core",
+    "typecheck": "npm run typecheck -w @li-fi-agentkit/core"
+  },
+  "overrides": {
+    "axios": "^1.15.0",
+    "@coinbase/cdp-sdk": {
+      "axios": "^1.15.0"
+    }
+  },
+  "dependencies": {
+    "axios": "^1.15.0"
+  }
+}

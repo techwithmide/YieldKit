@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.DS_Store
+
+# demo app (not publishing / not pushing)
+apps/web/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
